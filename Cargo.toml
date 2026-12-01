@@ -1,0 +1,18 @@
+[package]
+name = "plumbset-ifc"
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+description = "Fast IFC (STEP Part-21) reader with the official IFC2X3/IFC4/IFC4X3 EXPRESS schemas, a schema-typed model with inverse index, and property-set/spatial/material helpers"
+repository = "https://github.com/Huckcity/plumbset-ifc"
+homepage = "https://plumbset.app"
+documentation = "https://docs.rs/plumbset-ifc"
+readme = "README.md"
+keywords = ["ifc", "bim", "step", "express", "openbim"]
+categories = ["parser-implementations", "science", "encoding"]
+include = ["src/**", "schemas/**", "README.md", "LICENSE", "NOTICE.md", "Cargo.toml"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+memchr = "2"
